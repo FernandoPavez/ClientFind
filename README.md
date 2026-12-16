@@ -141,6 +141,14 @@ Para usarla desde el celular, publícala en un hosting Node.js con contraseña: 
 - [ ] Detectar el correo de contacto desde la web del negocio.
 - [ ] Exportar las maquetas como punto de partida editable del sitio final.
 
+## 📚 Qué aprendí
+
+- Construir un servidor HTTP con Node.js sin frameworks ni dependencias, para entender qué resuelve Express por debajo.
+- Integrar tres APIs externas (Google Places, PageSpeed Insights y Telegram) y controlar cuántas consultas corren a la vez con una cola de concurrencia.
+- Guardar datos en JSON con escrituras atómicas, para no corromper el archivo si el proceso se corta.
+- Proteger el panel con una cookie firmada con HMAC en vez de guardar sesiones.
+- Medir qué mensaje funciona mejor con un test A/B determinista.
+
 ## 🧑‍💻 Autoría
 
 Diseñado y desarrollado por **Fernando Pavez** ([GitHub](https://github.com/FernandoPavez)) para KaiKira TI ([@kaikira_ti](https://www.instagram.com/kaikira_ti/)).
