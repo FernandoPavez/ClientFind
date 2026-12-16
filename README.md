@@ -141,7 +141,6 @@ Para usarla desde el celular, publícala en un hosting Node.js con contraseña: 
 - [ ] Detectar el correo de contacto desde la web del negocio.
 - [ ] Exportar las maquetas como punto de partida editable del sitio final.
 
-## 👩‍💻 Autoría
+## 🧑‍💻 Autoría
 
-Desarrollado por **KaiKira TI**: landing pages para pymes.
-📸 Instagram: [@kaikira_ti](https://www.instagram.com/kaikira_ti/)
+Diseñado y desarrollado por **Fernando Pavez** ([GitHub](https://github.com/FernandoPavez)) para KaiKira TI ([@kaikira_ti](https://www.instagram.com/kaikira_ti/)).
